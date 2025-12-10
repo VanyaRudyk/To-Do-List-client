@@ -1,0 +1,40 @@
+.todo-list {
+  max-width: 800px;
+}
+
+.todo-list-header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-bottom: 1.5rem;
+}
+
+.todo-list-header h2 {
+  margin: 0;
+  color: #333;
+}
+
+.todo-list-stats {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 1rem;
+  background: white;
+  border-radius: 8px;
+  margin-bottom: 1.5rem;
+  box-shadow: 0 2px 5px rgba(0, 0, 0, 0.05);
+}
+
+.todo-list-stats .progress {
+  font-weight: 600;
+  color: #667eea;
+}
+
+.todo-items {
+  display: flex;
+  flex-direction: column;
+  gap: 1rem;
+}
+
+
+
